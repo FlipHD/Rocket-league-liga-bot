@@ -1,0 +1,18 @@
+{
+  "name": "rocket-league-liga-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for a private Rocket League league with verification, leaderboard and custom MMR.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.17.3",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
